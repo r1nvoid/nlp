@@ -1,0 +1,22 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Test and type-check caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local NLTK data and generated output
+.nltk_data/
+wordcloud_obama_circle.png
+
+# Local environment files
+.env
+.env.*
+!.env.example
